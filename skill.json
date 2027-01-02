@@ -3,6 +3,10 @@
     "0.56.0": {
       "url": "https://github.com/IntellectSolutionsCom/l9-ui-express/releases/download/v0.1.0/l9-ui-express.zip",
       "sha256": "0826e6cea21c0e4d901b1efa26fd19b7a0a1aa075ef875cc7fda8b6b1f8fadd1"
+    },
+    "0.57.0": {
+      "url": "https://github.com/IntellectSolutionsCom/l9-ui-express/releases/download/v0.2.0/l9-ui-express.zip",
+      "sha256": "196e67f13f3ff88a8ee69893ac70f35d8a775219462b3ca32f9e615d6ad1e798"
     }
   }
 }

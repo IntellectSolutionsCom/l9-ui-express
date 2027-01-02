@@ -23,6 +23,7 @@ Then ask your agent to put the L9 UI Express screens on your application, or rea
 
 | Version | For L9 |
 | --- | --- |
+| [0.2.0](https://github.com/IntellectSolutionsCom/l9-ui-express/releases/tag/v0.2.0) | 0.57.0 |
 | [0.1.0](https://github.com/IntellectSolutionsCom/l9-ui-express/releases/tag/v0.1.0) | 0.56.0 |
 
 `skill.json` is the list by which L9 finds the version for its release. The source is not published here. The screens were tried in Google Chrome only.
@@ -34,4 +35,4 @@ An early version: names and behaviour may still change from one to the next.
 MIT, see [LICENSE](LICENSE); the copyright holder is Intellect Solutions. The packages built into the screens keep their own licences, in `screens/licenses.md` of the installed folder.
 
 ---
-Updated: 2027-01-01
+Updated: 2027-01-02
